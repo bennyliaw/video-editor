@@ -1,0 +1,31 @@
+{
+  "video": "input/VID_20260526_122421019.mp4",
+  "duration": 116.58,
+  "still_images": [
+    {"path": "input/IMG_20260526_115826758.jpg", "duration": 2, "position": "start"},
+    {"path": "input/IMG_20260526_122134123.jpg", "duration": 2, "position": "start"},
+    {"path": "input/IMG_20260526_122659344.jpg", "duration": 2, "position": "end"}
+  ],
+  "segments": [
+    {"start": 0,  "end": 2,  "speed": 1.0},
+    {"start": 3,  "end": 22, "speed": 4.5},
+    {"start": 22, "end": 50, "speed": 2.5},
+    {"start": 50, "end": 60, "speed": 3},
+    {"start": 60, "end": 78, "speed": 10},
+    {"start": 78, "end": 105, "speed": 25}
+  ],
+  "captions": [
+    {"text": "hmm.. I ordered a queen bed, not a sushi roll :D", "clip_start": 0,  "clip_end": 6,  "position": "bottom", "size": 50},
+    {"text": "*snip snip...*",                                   "clip_start": 6,  "clip_end": 10, "position": "bottom", "size": 42},
+    {"text": "IT'S EXPANDING!!!",                               "clip_start": 14, "clip_end": 24, "position": "center", "size": 64},
+    {"text": "A queen bed was hiding inside all along!",        "clip_start": 26, "clip_end": 30, "position": "bottom", "size": 48}
+  ],
+  "effects": {
+    "color_grade": "warm",
+    "brightness_boost": true,
+    "fade_in": true,
+    "fade_out": true,
+    "sushi_overlay_until": 6,
+    "music": true
+  }
+}
